@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "item-4",
+    "title": "Sample Item 4",
+    "price": 299.99,
+    "category": "electronics"
+  },
+  {
+    "_id": "item-5",
+    "title": "Sample Item 5",
+    "price": 349.99,
+    "category": "books"
+  },
+  {
+    "_id": "item-6",
+    "title": "Sample Item 6", 
+    "price": 399.99,
+    "category": "clothing"
+  }
+]

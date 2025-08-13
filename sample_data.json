@@ -1,0 +1,23 @@
+[
+  {
+    "xt/id": "item-1",
+    "_id": "item-1",
+    "title": "Sample Item 1",
+    "price": 99.99,
+    "category": "electronics"
+  },
+  {
+    "xt/id": "item-2",
+    "_id": "item-2", 
+    "title": "Sample Item 2",
+    "price": 149.99,
+    "category": "books"
+  },
+  {
+    "xt/id": "item-3",
+    "_id": "item-3",
+    "title": "Sample Item 3", 
+    "price": 199.99,
+    "category": "clothing"
+  }
+]

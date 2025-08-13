@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  xtdb:
+    image: ghcr.io/xtdb/xtdb:latest
+    container_name: xtdb
+    ports:
+      - "5432:5432"
+    pull_policy: always
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./xtdb.edn:/etc/xtdb/xtdb.edn
+    environment:
+      _JAVA_OPTIONS: "-Xmx4g -Xms2g"
+      XTDB_CONFIG: /etc/xtdb/xtdb.edn
+

@@ -1,0 +1,11 @@
+log: !Kafka
+  # -- required
+
+  # A comma-separated list of host:port pairs to use for establishing the
+  # initial connection to the Kafka cluster.
+  # (Can be set as an !Env value)
+  bootstrapServers: "localhost:9092"
+
+  # Name of the Kafka topic to use for the log.
+  # (Can be set as an !Env value)
+  topic: "xtdb-log"
